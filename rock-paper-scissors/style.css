@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+:root {
+    --primary-color: #7D2AE8;
+    --background-color: #FFFFFF;
+    --base-color: #F6F7FB;
+    --text-color: white;
+    --transition: 0.2s ease-in-out;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    font-family: 'Roboto Slab', serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--base-color);
+    color: var(--primary-color);
+}
+
+h1 {
+    font-weight: 200;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Main */
+.container {
+    background-color: var(--background-color);
+    padding: 2rem 5rem;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+}
+
+.container .result_field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.container .result_field .top-section {
+    display: flex;
+    column-gap: 7rem;
+}
+
+.container .result_field .top-section img {
+    width: 100px;
+}
+
+.container .result_field .top-section .player-img img{
+    transform: rotate(90deg);
+}
+
+.container .result_field .top-section .cpu-img img {
+    transform: rotate(-90deg) rotateY(180deg);
+}
+
+.container.start .player-img {
+    transform-origin: left;
+    animation: anim 0.7s ease infinite;
+}
+
+.container.start .cpu-img {
+    transform-origin: right;
+    animation: anim2 0.7s ease infinite;
+}
+
+.bottom-section {
+    display: flex;
+    align-items: center;
+    margin-top: 2.5rem;
+    justify-content: space-between;
+    column-gap: 1rem;
+}
+
+.bottom-section .option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.5;
+    transition: var(--transition);
+    cursor: pointer;
+    width: 50px;
+    column-gap: 1rem;
+    transition: opacity 0.3s ease;
+}
+
+.bottom-section .option:hover {
+    opacity: 1;
+}
+
+.bottom-section .option.active {
+    opacity: 1;
+}
+
+.bottom-section .option * {
+    pointer-events: none;
+}
+
+.bottom-section .option img {
+    width: 60px;
+    height: auto;
+    margin: 0 2rem;
+    margin-bottom: 1rem;
+}
+
+
+/* Animation */
+@keyframes anim {
+    50% {
+        transform: rotate(10deg);
+      }
+}
+
+@keyframes anim2 {
+    50% {
+        transform: rotate(-10deg);
+      }
+}
+
+
+
+

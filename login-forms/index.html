@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <i class='bx bx-menu menu-button'></i>
+            <div class="logo">
+                <img src="./images/logo-removebg-preview.png" alt="">
+                <h2>CodingNepal</h2>
+            </div>
+            <div class="nav-bar">
+                <ul>
+                    <i class='bx bx-x close-button'></i>
+                    <li>Home</li>
+                    <li>Portfolio</li>
+                    <li>Courses</li>
+                    <li>About us</li>
+                    <li>Contact us</li>
+                </ul>
+            </div>
+            <div class="login-btn">LOG IN</div>
+        </nav>
+        <div class="blur-bg-overlay"></div>
+        <section class="user-auth">
+            <div class="login-form">
+                <div class="side-image">
+                    <h2>Welcome Back</h2>
+                    <p>Please log in using your personal <br> information to stay connected <br> with us.</p>
+                </div>
+                <form action="#">
+                    <i class='bx bx-x cancel-button'></i>
+
+                    <h2 class="margn-bot-8">LOGIN</h2>
+
+                    <div class="input-box margn-bot-10">
+                        <!-- <i class="fa fa-user icon"></i> -->
+                        <input type="text" id="Email" required/>
+                        <label for="Email"> Email </label>
+                    </div>
+
+                    <div class="input-box margn-bot-5">
+                        <!-- <i class="fa fa-user icon fa-2x"></i> -->
+                        <input type="password" id="Password" required>
+                        <label for="Password"> Password </label>
+                    </div>
+
+                    <div class="checkbox margn-bot-20"><a href="">Forgot your password?</a></div>
+
+                    <input id="signup" type="submit" value="Login" class="margn-bot-10">
+
+                    <div class="link"><p> Don't have an account? <a href="#" class="signup-page-btn">Signup</a></p></div>
+
+                </form>
+            </div>
+
+            <div class="signup-form login-form">
+                <div class="side-image">
+                    <h2>Create Account</h2>
+                    <p>To become a part of our community,<br> please sign up using your personal<br> information.</p>
+                </div>
+                <form action="#">
+                    <i class='bx bx-x cancel-button'></i>
+                    
+                    <h2 class="margn-bot-8">SIGNUP</h2>
+
+                    <div class="input-box margn-bot-10">
+                        <!-- <i class="fa fa-user icon"></i> -->
+                        <input type="text" id="Email" required/>
+                        <label for="Email"> Enter your email </label>
+                    </div>
+
+                    <div class="input-box margn-bot-5">
+                        <!-- <i class="fa fa-user icon fa-2x"></i> -->
+                        <input type="password" id="Password" required>
+                        <label for="Password"> Enter your password </label>
+                    </div>
+
+                    <div class="checkbox margn-bot-20">
+                        <input type="checkbox"> I agree to the
+                        <a href="">terms and conditions</a>
+                    </div>
+
+                    <input id="signup" type="submit" value="Sign up" class="margn-bot-10">
+
+                    <div class="link"><p> Already have an account? <a href="#" class="login-page-btn">Login</a></p></div>
+
+                </form>
+            </div>
+
+        </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,341 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+:root {
+    --primary-color: #1BDAF0;
+    --background-color: #DDE1E7;
+    --base-color: #fff;
+    --text-color: #fff;
+    --transition: 0.2s ease-in-out;
+    --box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.2),
+                -4px -4px 7px rgba(255, 255, 255, 0.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    font-family: 'Roboto Slab', serif;
+    height: 100vh;
+    justify-content: center;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.margn-bot-8 { margin-bottom: 0.8rem; }
+.margn-bot-5 { margin-bottom: 0.5rem; }
+.margn-bot-10 { margin-bottom: 1rem; }
+.margn-bot-20 { margin-bottom: 2rem; }
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Main */
+.container {
+    width: 100%;
+    height:100vh;
+    background: url(./images/hero-bg.jpg) no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.container nav {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.container nav .logo {
+    display: flex;
+    column-gap: 0.5rem;
+    align-items: center;
+    cursor: pointer;
+}
+
+.container nav .menu-button {
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: none;
+}
+
+.container nav .logo img {
+    object-fit: cover;
+    height: 50px;
+    width: auto;
+}
+
+.container nav .nav-bar ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.container nav .nav-bar ul.show-menu {
+    left: 0;
+}
+
+
+.container nav .close-button {
+    cursor: pointer;
+    color: #000000;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 1.5rem;
+    display: none;
+}
+
+.container nav .nav-bar ul li {
+    list-style: none;
+    margin: 0 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container nav .nav-bar ul li:hover {
+    color: var(--primary-color);
+    scale: 1.1;
+}
+
+.container nav .login-btn {
+    padding: 0.7rem 1.2rem;
+    background-color: #fff;
+    color: #3B626D;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container nav .login-btn:hover {
+    background-color: #d4d4d4;
+    scale: 1.1;
+}
+
+.container.blur .blur-bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    pointer-events: none;
+}
+
+.container .user-auth {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container .user-auth .login-form, .signup-form {
+    height:400px;
+    width: 700px;
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: white;
+    column-gap: 1rem;
+    padding: 0.2rem;
+    transform: translateY(-100px);
+    transition: all 0.2s ease;
+}
+
+.container .user-auth .login-form.active, .container .user-auth .signup-form.active  {
+    transform: translateY(0);
+}
+
+.container .user-auth .login-form .side-image {
+    position: relative;
+    background: url(./images/login-img.jpg) no-repeat center center/cover;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    row-gap: 2rem;
+}
+
+.container .user-auth .signup-form .side-image {
+    position: relative;
+    background: url(./images/signup-img.jpg) no-repeat center center/cover;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    row-gap: 2rem;
+}
+
+.container .user-auth .login-form form {
+    height: 100%;
+    width: 100%;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.container .user-auth .login-form form .cancel-button {
+    text-align: right;
+    color: black;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.container .user-auth .login-form form h2 {
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 3rem;
+}
+
+.input-box input {
+    position: absolute;
+    width: 100%;
+    height: 3rem;
+    padding: 0rem 1rem;
+    padding-top: 1rem;
+    border-radius: 2px;
+    transition: all 0.2s ease; 
+    border: 1px solid black;
+}
+
+.input-box label {
+    font-size: 1rem;
+    position: absolute;
+    top: 13px;
+    left: 1rem;
+    color: grey;
+    transition: all 0.2s ease-in-out;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+.input-box input:focus {
+    border: none;
+    outline: 2px solid var(--primary-color);
+}
+
+.input-box input:focus ~ label {
+    top: 3px;
+    color: var(--primary-color);
+    font-size: 0.7rem;
+    background-color: white;
+}
+
+.input-box input:valid ~ label {
+    top: 3px;
+    font-size: 0.7rem;
+    color: var(--primary-color);
+}
+
+input[type = "submit"] {
+    height: 50px;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 0.3rem;
+    cursor: pointer;
+}
+
+form p {
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.checkbox {
+    font-size: 0.8rem;
+    display: flex;
+    column-gap: 0.3rem;
+}
+
+.signup-form {
+    display: none;
+    margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+    .container .user-auth .login-form, .signup-form {
+        width: 95%;
+    }
+
+    .container .user-auth .login-form .side-image {
+        display: none;
+    }
+
+    .container .user-auth .login-form, .signup-form {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 950px) {
+    .container nav :is(.menu-button, .close-button) {
+        display: block;
+    }
+
+    .container nav {
+        padding: 15px;
+        justify-content: space-between;
+    }
+
+    .container nav .logo img {
+        display: none;
+    }
+
+    .container nav .logo h2 {
+        font-size: 1.4rem;
+    }
+
+    .container nav .nav-bar ul {
+        position: fixed;
+        left: -100%;
+        top: 0;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        padding-top: 60px;
+        text-align: center;
+        background-color: #fff;
+    }
+
+    .container nav .nav-bar ul li {
+        color: #000;
+        display: inline-flex;
+        margin: 20px 0;
+        font-size: 1.2rem;
+    }
+
+    .container nav .login-btn {
+        font-size: 0.9rem;
+        padding: 7px 10px;
+    }
+
+}

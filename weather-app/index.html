@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="search-section">
+            <input type="text" class="search-bar" placeholder="Enter city name">
+            <div class="search-button"><i class='bx bx-search'></i></div>
+        </div>
+        <div class="error" style="color: white; font-size: 0.8rem; margin-top: 0.4rem;">
+            <p>Invalid city name</p>
+        </div>
+        <div class="weather-icon weather">
+            <img src="./images/clear.png" alt="">
+        </div>
+        <div class="location-celsius weather">
+            <div class="celsius"><span class="celsius-number">1</span>&deg;C</div>
+            <div class="location">omo</div>
+        </div>
+        <div class="humidity-windspeed weather">
+            <div class="humidity">
+                <img src="./images/humidity.png" alt="">
+                <div class="humidity-value">
+                    <p class="humidity-value-number">90%</p>
+                    <p>Humidity</p>
+                </div>
+            </div>
+            <div class="windspeed">
+                <img src="./images/wind.png" alt="">
+                <div class="windspeed-value">
+                    <p><span>90</span> km/h</p>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
